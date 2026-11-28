@@ -1,6 +1,6 @@
 ## Hi, I'm Matt! 👋
 
-I am a 3rd year Computer Science major at UC Irvine, and I'm passionate about web development.
+I am a 4th year Computer Science major at UC Irvine, and I'm passionate about web development.
 
 - 🐜🍽 Regents' Scholar at UC Irvine
 - 🖥️ Currently working on web development in **React**
